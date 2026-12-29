@@ -8,7 +8,7 @@ A sleek dark-theme responsive dealership website showcasing curated vehicle inve
 ![Responsive](https://img.shields.io/badge/Design-Responsive-d62839)
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 
-**Live Demo:** [https://USERNAME.github.io/car-showroom-website/](https://USERNAME.github.io/car-showroom-website/) *(update `USERNAME` after enabling GitHub Pages)*
+**Live Demo:** [https://Hussam3471.github.io/car-showroom-website/](https://Hussam3471.github.io/car-showroom-website/) *(update `Hussam3471` after enabling GitHub Pages)*
 
 ## Screenshots
 
@@ -50,7 +50,7 @@ Then visit [http://localhost:8080](http://localhost:8080).
 ## Configuration
 
 - **Live Test-Drive Submissions (Formspree):** In `index.html`, replace `YOUR_FORM_ID` in `action="https://formspree.io/f/YOUR_FORM_ID"` with your Formspree form ID. While the placeholder remains, the form validates inputs locally and confirms requests in demo mode.
-- **Social Preview Metadata:** Replace `USERNAME` in the `og:image` and `og:url` tags inside `index.html` after publishing.
+- **Social Preview Metadata:** Replace `Hussam3471` in the `og:image` and `og:url` tags inside `index.html` after publishing.
 
 ## GitHub Pages Deployment
 
@@ -92,4 +92,4 @@ This project is licensed under the [MIT License](LICENSE). All dealership brandi
 
 ## Author
 
-Hussam Orabi — [GitHub](https://github.com/USERNAME) · [LinkedIn](LINKEDIN_URL)
+Hussam Orabi — [GitHub](https://github.com/Hussam3471) · [LinkedIn](https://www.linkedin.com/in/hussam-orabi-947a31197/)
