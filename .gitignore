@@ -1,0 +1,23 @@
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment & logs
+.env
+.env.local
+*.log
+
+# Dependencies & local build caches (if added later)
+node_modules/
+dist/
